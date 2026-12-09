@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="北京手绘底图">
+  <rect width="1200" height="800" fill="#FCFAF5"/>
+  <g fill="none" stroke="#E5C9A8" stroke-width="4">
+    <rect x="300" y="180" width="600" height="460" rx="24"/>
+    <rect x="380" y="250" width="440" height="320" rx="16"/>
+  </g>
+  <g stroke="#C8553D" stroke-width="4" fill="none">
+    <path d="M600 180v460"/>
+    <path d="M300 410h600"/>
+  </g>
+  <g fill="#F2C14E" opacity="0.6">
+    <rect x="470" y="330" width="260" height="160" rx="10"/>
+    <rect x="520" y="370" width="160" height="80" rx="8"/>
+  </g>
+  <g fill="none" stroke="#D9C9B0" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round">
+    <path d="M140 250c80 40 140 0 220 40"/>
+    <path d="M160 640c90-40 170-10 250-50"/>
+    <path d="M980 240c60 40 100 100 160 120"/>
+  </g>
+  <g fill="#D9E8C8">
+    <circle cx="200" cy="440" r="40"/>
+    <circle cx="1010" cy="520" r="50"/>
+    <circle cx="1080" cy="240" r="26"/>
+  </g>
+  <g fill="none" stroke="#7FA8C9" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <path d="M160 560c70-20 120 20 190 0"/>
+    <path d="M900 660c70-24 130 10 190-10"/>
+  </g>
+  <g fill="#C8553D" opacity="0.14">
+    <path d="M180 180l60-40 60 40z"/>
+    <path d="M900 200l60-40 60 40z"/>
+  </g>
+</svg>

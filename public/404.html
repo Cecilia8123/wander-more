@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>拾光旅行 · 正在回到地图</title>
+    <script>
+      sessionStorage.setItem('wm:redirect', location.pathname + location.search + location.hash)
+      location.replace('/index.html')
+    </script>
+  </head>
+  <body style="background:#FBF6EC;font:16px/1.7 system-ui,sans-serif;color:#3E3A36;padding:32px">
+    <p>页面正在跳转，如果没有自动返回，请点击 <a href="/index.html">回到拾光旅行</a>。</p>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="西安手绘底图">
+  <rect width="1200" height="800" fill="#FCFAF6"/>
+  <g fill="none" stroke="#DDBE92" stroke-width="4">
+    <rect x="320" y="200" width="560" height="420" rx="18"/>
+    <path d="M320 410h560"/>
+    <path d="M600 200v420"/>
+  </g>
+  <g fill="#E9D3B3">
+    <rect x="520" y="240" width="160" height="110" rx="10"/>
+    <rect x="380" y="450" width="140" height="90" rx="8"/>
+  </g>
+  <g fill="none" stroke="#C58C5B" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round">
+    <path d="M140 260c80 30 140 10 200 50"/>
+    <path d="M160 620c90-40 160-10 240-40"/>
+    <path d="M900 260c60 30 100 80 160 100"/>
+  </g>
+  <g fill="#D9E8C8">
+    <circle cx="220" cy="470" r="36"/>
+    <circle cx="1000" cy="470" r="42"/>
+  </g>
+  <g fill="none" stroke="#7FA8C9" stroke-width="4" stroke-linecap="round" opacity="0.45">
+    <path d="M180 560c60-30 120 0 170-10"/>
+    <path d="M880 660c60-24 120 0 170-20"/>
+  </g>
+  <g fill="#C8553D" opacity="0.18">
+    <circle cx="600" cy="300" r="46"/>
+    <rect x="570" y="320" width="60" height="80" rx="4"/>
+  </g>
+</svg>

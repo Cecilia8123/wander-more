@@ -1,0 +1,32 @@
+@use "sass:map";
+@use "tokens" as *;
+
+@mixin wm-up($key) {
+  @media (min-width: map.get($wm-bp, $key)) {
+    @content;
+  }
+}
+
+@mixin wm-down($key) {
+  @media (max-width: map.get($wm-bp, $key) - 1px) {
+    @content;
+  }
+}
+
+@mixin wm-mobile {
+  @media (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin wm-tablet {
+  @media (min-width: 768px) and (max-width: 1023px) {
+    @content;
+  }
+}
+
+@mixin wm-desktop {
+  @media (min-width: 1024px) {
+    @content;
+  }
+}

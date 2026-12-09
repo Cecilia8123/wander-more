@@ -1,0 +1,218 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wm-container {
+  width: 100%;
+  max-width: var(--wm-content-max);
+  margin-inline: auto;
+  padding-inline: var(--wm-sp-4);
+}
+
+.wm-card {
+  background: var(--wm-card);
+  border: 1.5px dashed var(--wm-line);
+  border-radius: var(--wm-r-md);
+  box-shadow: var(--wm-shadow-card);
+  padding: var(--wm-sp-4);
+}
+
+.wm-card--interactive {
+  transition: border-color var(--wm-dur-fast) var(--wm-ease),
+    box-shadow var(--wm-dur-fast) var(--wm-ease), transform var(--wm-dur-fast) var(--wm-ease);
+}
+
+.wm-card--interactive:hover {
+  border-style: solid;
+  border-color: var(--wm-accent);
+  box-shadow: var(--wm-shadow-lift);
+}
+
+.wm-card--interactive:focus-visible {
+  border-style: solid;
+  border-color: var(--wm-focus);
+  box-shadow: var(--wm-shadow-lift);
+}
+
+.wm-btn {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: var(--wm-sp-2);
+  padding: 12px 24px;
+  border-radius: var(--wm-r-pill);
+  font-size: var(--wm-fs-body);
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color var(--wm-dur-fast) var(--wm-ease),
+    border-color var(--wm-dur-fast) var(--wm-ease), transform var(--wm-dur-fast) var(--wm-ease);
+}
+
+.wm-btn:active {
+  transform: scale(0.97);
+}
+
+.wm-btn:disabled,
+.wm-btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.wm-btn--primary {
+  background: var(--wm-accent);
+  color: var(--wm-ink-strong);
+}
+
+.wm-btn--primary:hover:not(:disabled) {
+  background: var(--wm-accent-press);
+}
+
+.wm-btn--ghost {
+  background: transparent;
+  border: 1.5px solid var(--wm-line);
+  color: var(--wm-ink);
+}
+
+.wm-btn--ghost:hover:not(:disabled) {
+  background: var(--wm-tint-accent);
+  border-color: var(--wm-accent);
+}
+
+.wm-btn--danger {
+  background: transparent;
+  border: 1.5px solid var(--wm-red);
+  color: var(--wm-red);
+}
+
+.wm-btn--sm {
+  min-height: 36px;
+  padding: 8px 16px;
+  font-size: var(--wm-fs-sm);
+}
+
+.wm-tag {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border: 1.5px solid var(--wm-line);
+  border-radius: var(--wm-r-pill);
+  background: var(--wm-card);
+  color: var(--wm-ink);
+  font-size: var(--wm-fs-sm);
+  white-space: nowrap;
+  transition: background-color var(--wm-dur-fast) var(--wm-ease),
+    border-color var(--wm-dur-fast) var(--wm-ease);
+}
+
+.wm-tag--sm {
+  min-height: 26px;
+  padding: 2px 10px;
+  font-size: var(--wm-fs-xs);
+}
+
+.wm-tag[aria-pressed="true"],
+.wm-tag--active {
+  background: var(--wm-accent);
+  border-color: var(--wm-accent);
+  color: var(--wm-ink-strong);
+  font-weight: 600;
+}
+
+.wm-field {
+  display: block;
+}
+
+.wm-field__label {
+  display: block;
+  margin-bottom: var(--wm-sp-2);
+  font-size: var(--wm-fs-sm);
+  font-weight: 600;
+  color: var(--wm-ink);
+}
+
+.wm-field__required {
+  color: var(--wm-red);
+}
+
+.wm-field__input,
+.wm-field input,
+.wm-field textarea,
+.wm-field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--wm-line);
+  border-radius: var(--wm-r-md);
+  background: var(--wm-card);
+  color: var(--wm-ink);
+  font-size: 16px;
+  line-height: 1.4;
+  transition: border-color var(--wm-dur-fast) var(--wm-ease),
+    box-shadow var(--wm-dur-fast) var(--wm-ease);
+}
+
+.wm-field input::placeholder,
+.wm-field textarea::placeholder {
+  color: var(--wm-secondary);
+}
+
+.wm-field__input:focus,
+.wm-field input:focus,
+.wm-field textarea:focus,
+.wm-field select:focus {
+  border-color: var(--wm-accent);
+  box-shadow: 0 0 0 3px var(--wm-tint-accent);
+  outline: none;
+}
+
+.wm-field--error .wm-field__input,
+.wm-field--error input,
+.wm-field--error textarea,
+.wm-field--error select {
+  border-color: var(--wm-error);
+}
+
+.wm-field__error {
+  display: flex;
+  gap: 4px;
+  margin-top: var(--wm-sp-1);
+  color: var(--wm-error);
+  font-size: var(--wm-fs-sm);
+  line-height: 1.4;
+}
+
+.wm-decor {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+.wm-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--wm-sp-2);
+}
+
+.wm-muted {
+  color: var(--wm-secondary);
+  font-size: var(--wm-fs-sm);
+}
+
+@media (max-width: 767px) {
+  .wm-container {
+    padding-inline: var(--wm-sp-4);
+  }
+}

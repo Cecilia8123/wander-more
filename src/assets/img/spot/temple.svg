@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="古寺插画">
+  <rect width="800" height="600" fill="#FBF2E4"/>
+  <g fill="#E9D3B3">
+    <path d="M0 320c120-70 200-40 320-80s260-90 480-30v390H0z"/>
+    <path d="M120 250l80-50 80 50z"/>
+  </g>
+  <g fill="#C8553D">
+    <path d="M300 210c80-46 160-46 240 0-40 14-80 20-120 20s-80-6-120-20z"/>
+    <path d="M280 240c100-40 200-40 300 0-50 16-100 22-150 22s-100-6-150-22z"/>
+    <rect x="330" y="250" width="180" height="150" rx="6"/>
+    <rect x="300" y="260" width="30" height="140" rx="4" opacity="0.75"/>
+    <rect x="510" y="260" width="30" height="140" rx="4" opacity="0.75"/>
+  </g>
+  <g fill="#F2C14E">
+    <rect x="390" y="300" width="60" height="100" rx="4"/>
+    <circle cx="420" cy="290" r="14"/>
+  </g>
+  <g fill="none" stroke="#D9C9B0" stroke-width="4" stroke-linecap="round">
+    <path d="M260 430h320"/>
+    <path d="M330 450h180"/>
+  </g>
+  <g fill="#D9E8C8">
+    <circle cx="120" cy="400" r="46"/>
+    <circle cx="700" cy="380" r="52"/>
+    <circle cx="180" cy="330" r="26"/>
+  </g>
+  <g fill="none" stroke="#BFD8CB" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M60 500c60-20 120 10 180-6"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="成都手绘底图">
+  <rect width="1200" height="800" fill="#F9FBF6"/>
+  <g fill="none" stroke="#9BC3B6" stroke-width="5" stroke-linecap="round">
+    <path d="M150 300c120 40 180-20 300 20s160 100 280 60 180-80 320-40"/>
+    <path d="M200 520c140-40 220 20 340-20s140-70 260-40 180 70 240 40"/>
+  </g>
+  <g fill="#D9E8C8">
+    <circle cx="280" cy="220" r="40"/>
+    <circle cx="940" cy="240" r="46"/>
+    <circle cx="1020" cy="600" r="34"/>
+    <circle cx="300" cy="640" r="30"/>
+  </g>
+  <g fill="none" stroke="#E5D5BC" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round">
+    <path d="M180 400c100 40 200 0 300 40s140 80 240 60"/>
+    <path d="M760 180c60 40 90 80 170 90"/>
+  </g>
+  <g fill="#BFD8CB" opacity="0.6">
+    <path d="M500 420l40-60 40 60z"/>
+    <path d="M570 430l30-44 30 44z"/>
+  </g>
+  <g fill="#F0B7B3" opacity="0.7">
+    <circle cx="420" cy="320" r="9"/>
+    <circle cx="800" cy="380" r="11"/>
+    <circle cx="880" cy="330" r="7"/>
+  </g>
+  <g fill="none" stroke="#E8874A" stroke-width="3" stroke-linecap="round" opacity="0.4">
+    <path d="M140 720c80-24 150 0 220-20"/>
+    <path d="M880 700c60-20 120 0 180-20"/>
+  </g>
+</svg>

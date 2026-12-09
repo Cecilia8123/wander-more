@@ -1,0 +1,95 @@
+/* 手账横线本：内容与 28px 横线严格对齐 */
+.wm-journal-sheet {
+  --wm-rule: 28px;
+  --wm-pad: var(--wm-sp-5);
+  position: relative;
+  padding: var(--wm-sp-5) var(--wm-pad) var(--wm-sp-5) calc(var(--wm-pad) + 28px);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0 calc(var(--wm-rule) - 1px),
+    var(--wm-tint-rule) calc(var(--wm-rule) - 1px) var(--wm-rule)
+  );
+  background-attachment: local;
+  line-height: var(--wm-rule);
+}
+
+.wm-journal-sheet::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--wm-pad) + 24px);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(200, 85, 61, 0.18);
+  pointer-events: none;
+}
+
+/* 拍立得相纸 */
+.wm-polaroid {
+  position: relative;
+  display: block;
+  padding: 12px 12px 28px;
+  border-radius: 4px;
+  background: var(--wm-card);
+  box-shadow: var(--wm-shadow-card);
+  transform: rotate(var(--wm-tilt, -1.5deg));
+  transition: box-shadow var(--wm-dur-fast) var(--wm-ease),
+    transform var(--wm-dur-fast) var(--wm-ease);
+}
+
+.wm-polaroid--flat {
+  transform: none;
+}
+
+.wm-polaroid__frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--wm-tint-line);
+  aspect-ratio: var(--wm-ratio, 4 / 3);
+}
+
+.wm-polaroid__frame::before {
+  content: "";
+  display: block;
+  padding-top: calc(100% / var(--wm-ratio, 1.3333));
+}
+
+.wm-polaroid__frame > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wm-polaroid__caption {
+  margin-top: var(--wm-sp-2);
+  font-size: var(--wm-fs-xs);
+  color: var(--wm-secondary);
+  text-align: center;
+}
+
+/* 纸胶带：仅挂在空白角，不承载交互 */
+.wm-tape {
+  position: absolute;
+  width: 80px;
+  height: 24px;
+  background: rgba(242, 193, 78, 0.82);
+  transform: rotate(var(--wm-tape-rotate, -4deg));
+  clip-path: polygon(
+    0 6%, 5% 0, 10% 6%, 15% 0, 85% 0, 90% 6%, 95% 0, 100% 6%,
+    100% 94%, 95% 100%, 90% 94%, 85% 100%, 15% 100%, 10% 94%, 5% 100%, 0 94%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.wm-tape--pink {
+  background: rgba(240, 183, 179, 0.82);
+}
+
+.wm-tape--teal {
+  background: rgba(111, 175, 155, 0.82);
+}

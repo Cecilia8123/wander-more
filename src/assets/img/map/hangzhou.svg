@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="杭州手绘底图">
+  <rect width="1200" height="800" fill="#FAFCF7"/>
+  <g fill="#CFE4DE" stroke="#9BC3B6" stroke-width="3">
+    <path d="M300 250c90-40 230-30 340 20 80 36 120 110 90 180-30 70-120 90-220 80-110-10-210-60-240-140-24-64 0-124 30-140z"/>
+  </g>
+  <g fill="none" stroke="#BFD8CB" stroke-width="4" stroke-linecap="round">
+    <path d="M210 320c60 20 110 0 150 24s40 70 90 84"/>
+    <path d="M700 300c70 30 110 90 180 110"/>
+    <path d="M150 560c90 30 190 10 280 40"/>
+  </g>
+  <g fill="none" stroke="#E5D5BC" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round">
+    <path d="M180 180c100 60 190 20 290 70s160 130 260 140 180-20 250 30"/>
+    <path d="M240 620c100-40 190-20 290-60s150-90 260-90"/>
+  </g>
+  <g fill="#D9E8C8">
+    <circle cx="240" cy="420" r="34"/>
+    <circle cx="1040" cy="300" r="44"/>
+    <circle cx="960" cy="560" r="26"/>
+  </g>
+  <g fill="none" stroke="#6FAF9B" stroke-width="5" stroke-linecap="round" opacity="0.6">
+    <path d="M480 300c-20 40 10 70 0 110"/>
+    <path d="M540 320c-16 34 8 60 0 96"/>
+  </g>
+  <g fill="#F0B7B3" opacity="0.7">
+    <circle cx="620" cy="640" r="12"/>
+    <circle cx="680" cy="600" r="8"/>
+    <circle cx="580" cy="690" r="7"/>
+  </g>
+  <g fill="none" stroke="#E8874A" stroke-width="3" stroke-linecap="round" opacity="0.4">
+    <path d="M120 700c70-24 140 6 210-14"/>
+    <path d="M900 720c60-20 120 0 170-16"/>
+  </g>
+</svg>

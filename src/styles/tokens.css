@@ -1,0 +1,90 @@
+:root {
+  /* 颜色：全站唯一色值来源 */
+  --wm-paper: #fdfbf7;
+  --wm-card: #fffefb;
+  --wm-ink: #3e3a36;
+  --wm-ink-strong: #2e2a27;
+  --wm-secondary: #7a6f63;
+  --wm-line: #d9c9b0;
+  --wm-accent: #e8874a;
+  --wm-accent-press: #d2762f;
+  --wm-red: #c8553d;
+  --wm-teal: #6faf9b;
+  --wm-teal-deep: #3f6f60;
+  --wm-teal-ink: #4f7f6f;
+  --wm-red-deep: #8f3125;
+  --wm-blue: #7fa8c9;
+  --wm-yellow: #f2c14e;
+  --wm-pink: #f0b7b3;
+  --wm-star: #f5b301;
+  --wm-error: #c0392b;
+  --wm-focus: #9c4b1e;
+
+  --wm-shadow-color: rgba(62, 58, 54, 0.08);
+  --wm-shadow-card: 0 2px 8px rgba(62, 58, 54, 0.08);
+  --wm-shadow-lift: 0 6px 18px rgba(62, 58, 54, 0.1);
+  --wm-shadow-modal: 0 12px 32px rgba(62, 58, 54, 0.18);
+
+  --wm-tint-accent: rgba(232, 135, 74, 0.08);
+  --wm-tint-line: rgba(217, 201, 176, 0.12);
+  --wm-tint-rule: rgba(217, 201, 176, 0.38);
+  --wm-overlay: rgba(46, 42, 39, 0.42);
+
+  /* 字体：手写体只用于标题/标签，正文走系统栈 */
+  --wm-font-display: "WM Hand", "LXGW WenKai", "STKaiti", "KaiTi", "Songti SC", serif;
+  --wm-font-body: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+    "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+
+  /* 字号 */
+  --wm-fs-h1: clamp(24px, 1.5rem + 1.1vw, 40px);
+  --wm-fs-h2: clamp(20px, 1.25rem + 0.5vw, 28px);
+  --wm-fs-h3: clamp(17px, 1.06rem + 0.2vw, 20px);
+  --wm-fs-body: clamp(15px, 0.94rem + 0.1vw, 16px);
+  --wm-fs-sm: 14px;
+  --wm-fs-xs: 13px;
+
+  --wm-lh-h1: 1.35;
+  --wm-lh-h2: 1.4;
+  --wm-lh-h3: 1.5;
+  --wm-lh-body: 1.75;
+
+  /* 间距 / 圆角 / 层级 / 动效 */
+  --wm-sp-1: 4px;
+  --wm-sp-2: 8px;
+  --wm-sp-3: 12px;
+  --wm-sp-4: 16px;
+  --wm-sp-5: 24px;
+  --wm-sp-6: 32px;
+  --wm-sp-7: 48px;
+  --wm-sp-8: 64px;
+
+  --wm-r-sm: 4px;
+  --wm-r-md: 8px;
+  --wm-r-lg: 12px;
+  --wm-r-pill: 999px;
+
+  --wm-z-map: 0;
+  --wm-z-pin: 10;
+  --wm-z-overlay: 20;
+  --wm-z-header: 100;
+  --wm-z-modal: 1000;
+  --wm-z-coach: 1050;
+  --wm-z-toast: 1100;
+
+  --wm-dur-fast: 150ms;
+  --wm-dur-base: 220ms;
+  --wm-dur-slow: 300ms;
+  --wm-ease: cubic-bezier(0.2, 0.8, 0.3, 1);
+
+  --wm-hit: 44px;
+  --wm-content-max: 1200px;
+  --wm-tilt: -1.5deg;
+  --wm-tape-rotate: -4deg;
+  --wm-header-h: 64px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --wm-tilt: 0deg;
+  }
+}

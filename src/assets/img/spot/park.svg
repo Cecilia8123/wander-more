@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="园林插画">
+  <rect width="800" height="600" fill="#F5F6EA"/>
+  <g fill="none" stroke="#9BC3B6" stroke-width="5" stroke-linecap="round">
+    <path d="M0 400c100-40 180 20 280-10s160-50 280-20 160 30 240 10"/>
+    <path d="M0 450c100-30 180 20 280 0s160-30 280-10 140 20 240 0"/>
+  </g>
+  <g fill="#D9E8C8">
+    <path d="M140 330c30-50 90-50 120 0-10 20-40 30-60 30s-50-10-60-30z"/>
+    <path d="M540 300c40-60 100-60 140 0-16 24-46 34-70 34s-54-10-70-34z"/>
+  </g>
+  <g fill="#C8553D" opacity="0.8">
+    <path d="M320 220l60-40 60 40z"/>
+    <path d="M300 250l80-50 80 50z"/>
+    <rect x="330" y="250" width="100" height="110" rx="6"/>
+  </g>
+  <g fill="#FFFDF8" opacity="0.95">
+    <ellipse cx="380" cy="310" rx="24" ry="16"/>
+    <ellipse cx="360" cy="290" rx="14" ry="10"/>
+    <ellipse cx="400" cy="290" rx="14" ry="10"/>
+  </g>
+  <g fill="none" stroke="#E8874A" stroke-width="4" stroke-linecap="round">
+    <path d="M470 350c40 20 60 50 60 80"/>
+    <path d="M540 360c30 20 50 40 50 60"/>
+  </g>
+  <g fill="#F0B7B3" opacity="0.85">
+    <circle cx="200" cy="430" r="10"/>
+    <circle cx="250" cy="460" r="7"/>
+    <circle cx="600" cy="430" r="9"/>
+  </g>
+</svg>

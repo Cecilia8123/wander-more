@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="老街插画">
+  <rect width="800" height="600" fill="#FBF3E6"/>
+  <g fill="#EAD8BE">
+    <rect x="40" y="180" width="160" height="300" rx="10"/>
+    <rect x="230" y="220" width="140" height="260" rx="10"/>
+    <rect x="600" y="160" width="160" height="320" rx="10"/>
+  </g>
+  <g fill="#C8553D" opacity="0.85">
+    <path d="M30 180l90-50 90 50z"/>
+    <path d="M590 160l90-50 90 50z"/>
+    <path d="M220 220l80-44 80 44z"/>
+  </g>
+  <g fill="#F2C14E">
+    <circle cx="120" cy="300" r="16"/>
+    <circle cx="300" cy="330" r="14"/>
+    <circle cx="680" cy="290" r="16"/>
+  </g>
+  <g fill="none" stroke="#E8874A" stroke-width="5" stroke-linecap="round">
+    <path d="M390 200v280"/>
+    <path d="M390 220l70 30"/>
+  </g>
+  <g fill="#6FAF9B">
+    <rect x="410" y="250" width="50" height="70" rx="8"/>
+    <rect x="470" y="280" width="44" height="60" rx="8"/>
+  </g>
+  <g fill="none" stroke="#D9C9B0" stroke-width="4" stroke-linecap="round">
+    <path d="M60 500h680"/>
+    <path d="M100 530h600" stroke-dasharray="10 12"/>
+  </g>
+  <g fill="#F0B7B3" opacity="0.85">
+    <circle cx="520" cy="420" r="12"/>
+    <circle cx="470" cy="450" r="8"/>
+  </g>
+</svg>

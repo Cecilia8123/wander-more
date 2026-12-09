@@ -1,0 +1,24 @@
+$wm-bp: (
+  tablet: 768px,
+  desktop: 1024px,
+  wide: 1440px,
+  max: 2560px
+);
+
+$wm-sp: (
+  1: 4px,
+  2: 8px,
+  3: 12px,
+  4: 16px,
+  5: 24px,
+  6: 32px,
+  7: 48px,
+  8: 64px
+);
+
+$wm-r: (
+  sm: 4px,
+  md: 8px,
+  lg: 12px,
+  pill: 999px
+);
