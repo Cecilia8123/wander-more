@@ -13,7 +13,7 @@
 4. 使用指南：首次打开网页时会自动显示引导，之后可点击页面顶部的「使用指南」再次查看。
 
 ## 离线快速体验
-在[Releases 页面](https://github.com/Cecilia8123/wander-more/releases) 下载`wander-more-offline.zip`，解压后双击`index.html`即可快速体验离线版，无需安装 Node.js 或启动服务器。注意需要将`offline/`、`src/`和`index.html`保留在同一目录，以便页面加载脚本、样式和图片。
+在[Releases](https://github.com/Cecilia8123/wander-more/releases) 下载`wander-more-offline.zip`，解压后双击`index.html`即可快速体验离线版，无需安装 Node.js 或启动服务器。注意需要将`offline/`、`src/`和`index.html`保留在同一目录，以便页面加载脚本、样式和图片。
 
 ## 运行源码
 项目使用Vue 3、TypeScript、Vite、Vue Router、Pinia和SCSS。默认从本地JSON加载景点数据。
@@ -46,7 +46,7 @@ npm run dev
 | 页面路由、应用状态与数据读取 | [src/router/](src/router/)、[src/stores/](src/stores/)、[src/services/](src/services/) |
 | 测试与项目检查脚本 | [tests/](tests/)、[scripts/](scripts/) |
 
-##其他小组成员
-@Rui0046
-@Synic-kfcVme50
-@Hannah-next07
+## 其他小组成员
+[@Rui0046](https://github.com/Rui0046)  
+[@Synic-kfcVme50](https://github.com/Synic-kfcVme50)  
+[@Hannah-next07](https://github.com/Hannah-next07)  
